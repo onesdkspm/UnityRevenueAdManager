@@ -68,168 +68,168 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "AppLovinAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/AppLovinAdapter.xcframework.zip",
-            checksum: "c8812b772af1737b035c128402e221b54fbd60f297b661bddeefefcb41c95338"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/AppLovinAdapter.xcframework.zip",
+            checksum: "e632933aa3861e4ea058e174972cd5368f0c2a6669f1d32ed703f298ef82e6fb"
         ),
         .binaryTarget(
             name: "AppLovinMediationByteDanceAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/AppLovinMediationByteDanceAdapter.xcframework.zip",
-            checksum: "c145c7b412df489a032cf12dbbe480319486824390418b1c4b8433170d197dfe"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/AppLovinMediationByteDanceAdapter.xcframework.zip",
+            checksum: "c5381b9595f41e61e9798d4835f035968e9c5c3e767dce8cd674428bd20e40e2"
         ),
         .binaryTarget(
             name: "AppLovinMediationGoogleAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/AppLovinMediationGoogleAdapter.xcframework.zip",
-            checksum: "04dede1db0e8334007e665f719f849b8d4d92d144f09c97ec9c5145bec5648ac"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/AppLovinMediationGoogleAdapter.xcframework.zip",
+            checksum: "c544c18447f1406fa0c5e8d74d99aa2f4c0dfb733c73596fd212454bd3fad0d5"
         ),
         .binaryTarget(
             name: "AppLovinMediationGoogleAdManagerAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/AppLovinMediationGoogleAdManagerAdapter.xcframework.zip",
-            checksum: "74441c4e0aebf216888eeab7f2fb892ad7901072bae3a8db326362f1c9436e0c"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/AppLovinMediationGoogleAdManagerAdapter.xcframework.zip",
+            checksum: "a9f1d211e9fd51e8ff09d0c07fbd3b52e0bbfe6a596e8a2290cd69b9897825ce"
         ),
         .binaryTarget(
             name: "AppLovinMediationIronSourceAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/AppLovinMediationIronSourceAdapter.xcframework.zip",
-            checksum: "e5a1cf948466a4f9de0c31cfed34152741b84e5694543380d079bf0bea97bc73"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/AppLovinMediationIronSourceAdapter.xcframework.zip",
+            checksum: "ca09cf37a0f4112aa8bdf305db43a4a3e5cc834b08e37a28eb5ee901dc783052"
         ),
         .binaryTarget(
             name: "AppLovinMediationUnityAdsAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/AppLovinMediationUnityAdsAdapter.xcframework.zip",
-            checksum: "b0a9e8587b5f8972c0a4424ee74b048f6f2bf338a51f1ba1b8b15d8f2a722fe0"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/AppLovinMediationUnityAdsAdapter.xcframework.zip",
+            checksum: "c325b96fa8227d3620f0b8208bdc81e93781341291233c34efdf2ed790464de0"
         ),
         .binaryTarget(
             name: "AppLovinMediationVungleAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/AppLovinMediationVungleAdapter.xcframework.zip",
-            checksum: "ba3eeee0dd98284ec3b6cec9c0d51f2a7eb404f4e9b05e5fae767b66c2c536b8"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/AppLovinMediationVungleAdapter.xcframework.zip",
+            checksum: "93c3a7cd75c4bab84895ad213b060ce5c825712cb287fda3c8affb006ab43554"
         ),
         .binaryTarget(
             name: "AppLovinSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/AppLovinSDK.xcframework.zip",
-            checksum: "f9003fe446af7523b1e1f178a84e58b08c3a9cdf9979de6097ef78b5036af742"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/AppLovinSDK.xcframework.zip",
+            checksum: "0c3d0929b7f844591fc280b21d8be50eacb5c6411f5fbaf07f498e83f7753c62"
         ),
         .binaryTarget(
             name: "DTExchangeAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/DTExchangeAdapter.xcframework.zip",
-            checksum: "8e73b55e1d2b41676271dd9db6e6bd2eb6a9283463da939880224fb01f17cbe0"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/DTExchangeAdapter.xcframework.zip",
+            checksum: "3158f6e3105db5a9e25be64c66c2194de2a2de36c462c41c596db6b5687c630a"
         ),
         .binaryTarget(
             name: "FBAudienceNetwork",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/FBAudienceNetwork.xcframework.zip",
-            checksum: "f17b73a0103876a68a3cd602c64f0b0c2c0206bc1d74793516c9823c3d987732"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/FBAudienceNetwork.xcframework.zip",
+            checksum: "1140107771170989ee087214652975f5c8f2716603b7d656e4d7347f7a0e2bd8"
         ),
         .binaryTarget(
             name: "GoogleMobileAds",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/GoogleMobileAds.xcframework.zip",
-            checksum: "d61900103c333564a2dff80da6310edcaf9b98483c6a792c27e3e1aa2b9560bb"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/GoogleMobileAds.xcframework.zip",
+            checksum: "a181ada2edc8bc941911a0f9a134c28d3492c125602ab74dab5cd404d94e3ec4"
         ),
         .binaryTarget(
             name: "IASDKCore",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/IASDKCore.xcframework.zip",
-            checksum: "d44d830dfedecf05a41a371c34dc013f51709a5cfb505323481de22328ccbec8"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/IASDKCore.xcframework.zip",
+            checksum: "97d4e68ea561503640f2e9476665465a485db9274711fd42e018b88a2d50c247"
         ),
         .binaryTarget(
             name: "InMobiAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/InMobiAdapter.xcframework.zip",
-            checksum: "fbe8a2d811eb8c56159a7b92f6e21ed5a663b405fc95fc6700a19f1c1f8d47e6"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/InMobiAdapter.xcframework.zip",
+            checksum: "9eee2d0e3d336a1f712bd64a6d9e5e08c9f708a9b7ca9b2b75ef7b73ce945b1c"
         ),
         .binaryTarget(
             name: "InMobiSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/InMobiSDK.xcframework.zip",
-            checksum: "b13e6317d7adda0305cc7499693ff08155224fc79eece4ad859a819721f0a68f"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/InMobiSDK.xcframework.zip",
+            checksum: "88c95e4dd2070328c56a327f211aee1a2ba1ad6559e2979240da96af0cae929e"
         ),
         .binaryTarget(
             name: "IronSource",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/IronSource.xcframework.zip",
-            checksum: "dc078228c7ca71d2a72d617a7b57e355e2b07d2b7a0100063c70db6fae663843"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/IronSource.xcframework.zip",
+            checksum: "faab3693f71199b5a5747386653fdd896b87b8052d3712a8c0c1eafa18ca252f"
         ),
         .binaryTarget(
             name: "IronSourceAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/IronSourceAdapter.xcframework.zip",
-            checksum: "9382979b482010bf11a7a95b8144f5d0960b2a4553c9d4cb7f73d73121f252e8"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/IronSourceAdapter.xcframework.zip",
+            checksum: "7dae09ce1cb54f012e3439e439d5d7f971633797d7803dccfcb49538407daa26"
         ),
         .binaryTarget(
             name: "LiftoffMonetizeAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/LiftoffMonetizeAdapter.xcframework.zip",
-            checksum: "efabb2cd0a76b72fa5204d737287394ba07c3caf85b4aa22f95dfd750999701a"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/LiftoffMonetizeAdapter.xcframework.zip",
+            checksum: "d75c15202f9459341027499ca66e7428a952b9ead1f7385dd45e554939c59b39"
         ),
         .binaryTarget(
             name: "MetaAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/MetaAdapter.xcframework.zip",
-            checksum: "014b24354a6220614ab7b5ef8f29161d2b2299e4249a98e37a08443553baeecf"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/MetaAdapter.xcframework.zip",
+            checksum: "092094689e1dcf6bb4f287b0d4273687aa93d5537782b01b4b7fef9aa799b6b9"
         ),
         .binaryTarget(
             name: "MintegralAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/MintegralAdapter.xcframework.zip",
-            checksum: "5f16e5ae71e0ef499b5a25915d90ff76f3a456be6a8f2c3d7d1db1bb6c9ff018"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/MintegralAdapter.xcframework.zip",
+            checksum: "40764cf03a448082ce0680fba6ecb167515d97331fe85243f31cc292f4d209a8"
         ),
         .binaryTarget(
             name: "MTGSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/MTGSDK.xcframework.zip",
-            checksum: "1c9dda01942a20bae36e34f15cb0532c8f49a3a15ffcf6e30f4a75ae53d98613"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/MTGSDK.xcframework.zip",
+            checksum: "f8c0f01bc9934e27a1779cd7f9c3c659f9835bf9212e471b197ddc8ebdb4c4ca"
         ),
         .binaryTarget(
             name: "MTGSDKBanner",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/MTGSDKBanner.xcframework.zip",
-            checksum: "333a15a310c655955f4e0b194977124c22b0963f31ea9531739179fc6605e26b"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/MTGSDKBanner.xcframework.zip",
+            checksum: "29086489ea9f1455ccee015fb44c22c541924940cfa668b9b07c14a44d3543c2"
         ),
         .binaryTarget(
             name: "MTGSDKBidding",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/MTGSDKBidding.xcframework.zip",
-            checksum: "ba1c5b2a1fbb766ba4e8ebda7c45a2ce47d30bcc72c1a1cf9d7f0b9622eee1ab"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/MTGSDKBidding.xcframework.zip",
+            checksum: "62d8c438e5fb0931cb8354b090f5906c64bc990908444e2dbf5f15b97d37cdda"
         ),
         .binaryTarget(
             name: "MTGSDKInterstitialVideo",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/MTGSDKInterstitialVideo.xcframework.zip",
-            checksum: "88bfba7bdfcb4bf3b1dbcecfa33298f4e90964475dfbb68cc96bdc6545fd5b7e"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/MTGSDKInterstitialVideo.xcframework.zip",
+            checksum: "49b47e39ead23c5186e89fb5bc19b2f94d951e77d7094aa6b9d52832b54180bc"
         ),
         .binaryTarget(
             name: "MTGSDKNativeAdvanced",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/MTGSDKNativeAdvanced.xcframework.zip",
-            checksum: "608849aee6a56cacf8c105845ab23704d66325e4108c3f4b2bd03d4cc1380ed5"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/MTGSDKNativeAdvanced.xcframework.zip",
+            checksum: "624793347f56a5496b66b357cc573dce236bf24ce921c22269c46df8d194c0b3"
         ),
         .binaryTarget(
             name: "MTGSDKNewInterstitial",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/MTGSDKNewInterstitial.xcframework.zip",
-            checksum: "2e7a5d22f5496e92661765721b66643d21ee7657128a0913651889fef5efd499"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/MTGSDKNewInterstitial.xcframework.zip",
+            checksum: "d35fb77537a7bfb8c287b914b5c140b24e0bc136537a7515dfefca5390b9ab5d"
         ),
         .binaryTarget(
             name: "MTGSDKReward",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/MTGSDKReward.xcframework.zip",
-            checksum: "681062ada92ce1bef38b3cf8b208419b4c3e7ee19ba9ed8d2156e0da1af499c8"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/MTGSDKReward.xcframework.zip",
+            checksum: "712583c486c394a407f6c7bb96752a7944f75d4ab56ab7da058a43216a0cd7bf"
         ),
         .binaryTarget(
             name: "MTGSDKSplash",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/MTGSDKSplash.xcframework.zip",
-            checksum: "3a705ef3a4f3209e539cff095cf27fc3302ce52e002dedf4b7d022c3353f9183"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/MTGSDKSplash.xcframework.zip",
+            checksum: "b538e76c1103ea2d5c7ba159eb332128a0f4ec4faa3ba762b4644936660c8a61"
         ),
         .binaryTarget(
             name: "PAGAdSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/PAGAdSDK.xcframework.zip",
-            checksum: "9e8011b6047e91e90c02937efc7c81dfd66e3e7389ee45a352a44cb7a2406517"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/PAGAdSDK.xcframework.zip",
+            checksum: "1a8558b56b1a8e62d3f6be6efa20631b9a95fa1292b2adccf247919d153a0236"
         ),
         .binaryTarget(
             name: "UnityAdapter",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/UnityAdapter.xcframework.zip",
-            checksum: "5a21cf0d9ef2105ffd884d7644cfe3f79b11eec53abff9d032b310f201477463"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/UnityAdapter.xcframework.zip",
+            checksum: "9b874f82ae53a45df783884177e7a158599403168119f0896c2506f3dde74f7b"
         ),
         .binaryTarget(
             name: "UnityAds",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/UnityAds.xcframework.zip",
-            checksum: "b7ea3104bc42f096a1c92039308ed915eba56758d8af0543cf9d52f01e1952e0"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/UnityAds.xcframework.zip",
+            checksum: "885a739662a1d62a9e5b3d0b972a315dcb1bff65d91b982532be39313237be23"
         ),
         .binaryTarget(
             name: "UnityRevenueAdManager",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/UnityRevenueAdManager.xcframework.zip",
-            checksum: "af129f4c2757e96067e31ed2156bc7fb67f4410d00667fd7ae8812a3b7318459"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/UnityRevenueAdManager.xcframework.zip",
+            checksum: "53972bd67a3506fe6221daf360a5b59220c9a4268b5ff236a26b1cb371d0448c"
         ),
         .binaryTarget(
             name: "UserMessagingPlatform",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/UserMessagingPlatform.xcframework.zip",
-            checksum: "31ce6919deb680da87be72c5feea2176a8f43e0a816ac64578f1af1d2f43f5e4"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/UserMessagingPlatform.xcframework.zip",
+            checksum: "d67f2413cc1e7a6bbc28c76dfb1195e1c4d1b09b7a074b20037d733b13a2a681"
         ),
         .binaryTarget(
             name: "VungleAdsSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/1.0.4-dev-1474851/VungleAdsSDK.xcframework.zip",
-            checksum: "af30ac9240485ef41388c21d2cc9b4b4b19b702a845f6e0695829506d98c059b"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityRevenueAdManager/2.0.2-dev-1481116/VungleAdsSDK.xcframework.zip",
+            checksum: "59e5669991ea26bab639fcb60115a4e4b6da9a517a16fe446a9a1d642ff3f30a"
         ),
         
         // ========== Bundle Resources ==========
